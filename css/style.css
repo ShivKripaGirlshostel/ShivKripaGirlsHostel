@@ -303,9 +303,13 @@ ul, ol {
 .brand-tagline {
   font-size: 0.72rem;
   letter-spacing: 1.5px;
-  color: var(--color-primary);
+  color: var(--color-primary-hover);
   text-transform: uppercase;
-  font-weight: 700;
+  font-weight: 800;
+}
+
+.brand-tagline strong {
+  font-weight: 800;
 }
 
 .nav-links {
